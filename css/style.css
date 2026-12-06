@@ -124,7 +124,7 @@ h2.sm{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
 .svc:hover img{transform:scale(1.04)}
 .svc::after{
   content:'';position:absolute;inset:0;
-  background:linear-gradient(180deg,rgba(0,0,0,.42) 0%,rgba(0,0,0,.05) 42%,rgba(0,0,0,.55) 100%);
+  background:linear-gradient(180deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,.04) 38%,rgba(0,0,0,.82) 100%);
 }
 .svc-tag{
   position:absolute;top:14px;left:14px;z-index:2;
@@ -133,7 +133,7 @@ h2.sm{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
 }
 .svc-txt{
   position:absolute;left:16px;right:16px;bottom:16px;z-index:2;
-  color:#fff;font-size:13px;line-height:1.4;max-width:280px;
+  color:#fff;font-size:13px;line-height:1.4;max-width:280px;text-shadow:0 1px 8px rgba(0,0,0,.45);
 }
 .svc.tall{min-height:100%}
 .svc.tall .svc-txt{max-width:none}
