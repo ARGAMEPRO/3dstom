@@ -193,7 +193,7 @@ h2.sm{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
   grid-template-columns:1fr 1.4fr 1fr;gap:30px;align-items:start;
 }
 .foot .logo{position:static;transform:none}
-.foot .logo img{height:32px;filter:brightness(0) invert(1);opacity:.92}
+.foot .logo img{height:32px;filter:brightness(1.75) saturate(1.1)}
 .foot p{font-size:13px;color:#9aa3b1;line-height:1.5}
 .foot-links{display:flex;flex-direction:column;gap:8px;font-size:13.5px;justify-self:end;text-align:right}
 .foot-links a{color:#dfe3ea}
