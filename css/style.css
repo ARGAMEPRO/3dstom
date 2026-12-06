@@ -33,10 +33,10 @@ h2.sm{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
 .hdr-nav a{opacity:.85;transition:opacity .2s}
 .hdr-nav a:hover{opacity:1}
 .logo{
-  font-weight:800;font-size:22px;letter-spacing:-.03em;
   position:absolute;left:50%;transform:translateX(-50%);
+  display:block;line-height:0;
 }
-.logo span{color:var(--blue)}
+.logo img{height:38px;width:auto;display:block}
 .hdr{position:relative}
 .pill{
   background:var(--blue);color:#fff;border-radius:999px;
@@ -192,7 +192,8 @@ h2.sm{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
   max-width:1160px;margin:0 auto;display:grid;
   grid-template-columns:1fr 1.4fr 1fr;gap:30px;align-items:start;
 }
-.foot .logo{position:static;transform:none;font-size:20px}
+.foot .logo{position:static;transform:none}
+.foot .logo img{height:32px;filter:brightness(0) invert(1);opacity:.92}
 .foot p{font-size:13px;color:#9aa3b1;line-height:1.5}
 .foot-links{display:flex;flex-direction:column;gap:8px;font-size:13.5px;justify-self:end;text-align:right}
 .foot-links a{color:#dfe3ea}
@@ -227,7 +228,8 @@ h2.sm{font-size:clamp(24px,2.4vw,32px);line-height:1.12}
 @media(max-width:720px){
   .hdr{padding:16px 18px}
   .hdr-nav{display:none}
-  .logo{position:static;transform:none;font-size:19px}
+  .logo{position:static;transform:none}
+  .logo img{height:26px}
   .hdr{gap:10px}
   .hdr .pill{padding:9px 15px;font-size:13px}
   .hero{padding:10px 18px 56px}
